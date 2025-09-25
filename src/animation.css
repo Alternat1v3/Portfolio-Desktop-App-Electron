@@ -1,0 +1,215 @@
+@font-face {
+    font-family: Gotham;
+    src: url(../assets/Gotham-Black.otf);
+}
+
+@font-face {
+    font-family: Brandon;
+    src: url(../assets/brandon-grotesque-black-58a8a3e824392.otf);
+}
+
+html::-webkit-scrollbar {
+    width: 5px;
+    border-radius: 50px;
+}
+
+html::-webkit-scrollbar-thumb {
+    background-color: #5accb5;
+}
+.title {
+    width: 100%;
+    background-color: #0a0a0a;
+    height: 2rem;
+    -webkit-app-region: drag;
+}
+i {
+    position: fixed;
+    top: 10px;
+    right: 10px;
+    float: right;
+    color: white;
+    cursor: pointer;
+    padding-right: 0.7rem;
+    -webkit-app-region: no-drag;
+}
+body {
+    font-family: Gotham,
+        Arial, sans-serif;
+    background-color: #0a0a0a !important;
+    color: whitesmoke !important;
+}
+.row{
+   padding-bottom: 5rem !important;
+}
+.navbar-brand {
+    width: 15rem;
+    padding-left: 20px;
+}
+.nav-link{
+    border: none !important;
+}
+.footer {
+    background-color: #5accb5 !important;
+    font-family: Brandon;
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100% !important;
+}
+/* ANIMATION STARTS HERE */
+
+ul{
+    font-size: 20px;
+    font-family: Brandon;
+}
+.list-group-item {
+    position: relative;
+    display: block;
+    padding: .75rem 1.25rem;
+    margin-bottom: -1px;
+    background-color: transparent !important;
+    border: none !important;
+}
+h5{
+    line-height: 22px !important;
+}
+p{
+    color: #6600ff !important;
+    font-size: 16px !important;
+}
+.a{
+    background: transparent !important;
+    display: flex;
+    justify-content: center;
+    text-decoration: none !important;
+    align-items: center;
+    color: whitesmoke !important;
+    font-family: Brandon !important;
+    text-transform: uppercase !important;
+    padding: 0 25px 0 25px !important;
+    border:1px white solid !important;
+    border-radius: 50px !important;
+    cursor: pointer;
+    margin: 20px;
+    transition: all ease-in-out 0.2s;
+}
+.a{
+    border: none;
+        /* Remove the border around the button */
+        background: none;
+        /* Remove the background color of the button */
+        padding: 0;
+        /* Remove any padding inside the button */
+        cursor: pointer;
+        /* Change the cursor to a pointer when hovering over the button */
+        text-decoration: underline;
+}
+.a:hover {
+  background-color: #fff !important;
+  color: #000 !important;
+}
+.nav-item .active{
+    color: #6600ff !important;
+}
+.close{
+    color: whitesmoke !important;
+}
+.all{
+    width: 200px !important;
+    height: 16rem !important;
+    overflow: hidden !important;
+}
+.all img{
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    object-position: center center !important;
+}
+.nine{
+    width: 200px !important;
+    height: 18rem !important;
+    overflow: hidden !important;   
+}
+.nine img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    object-position: center center !important;
+}
+.zero{
+    width: 200px !important;
+    height: 17rem !important;
+    overflow: hidden !important;
+}
+.zero img{
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    object-position: center center !important;
+}
+.one{
+    width: 200px !important;
+    height: 16rem !important;
+    padding: 0.5rem !important;
+    overflow: hidden !important;
+}
+.one img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    object-position: center center !important;
+}
+.exc img{
+    width: auto !important;
+}
+.two{
+    width: 200px !important;
+    height: 15rem !important;
+    overflow: hidden !important;
+}
+.two img{
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    object-position: center center !important;
+}
+.btn-secondary{
+    background-color: transparent !important;
+    border-color: transparent !important;
+    font-weight: 400 !important;
+}
+.btn-secondary:hover{
+    background-color: #94e3d3 !important;
+    color: #000 !important;
+}
+.modal-body{
+    background: transparent !important;
+}
+.modal-header{
+    border-bottom: 0.1px solid whitesmoke !important;
+}
+.modal-footer {
+    border:none !important;
+}
+.modal-open .open{
+    overflow-y: scroll !important;
+    width: 100% !important;
+    padding-right: 0px !important;
+}
+.modal-content {
+    background: transparent !important;
+    border: none !important;
+    object-fit: contain !important;
+}
+.modal-content img{
+    max-width: 100%;
+    height: 100% !important;
+    max-height: 720px !important;
+    object-fit: contain !important;
+}
+.carousel-indicators .active{
+    color: #5accb5 !important ;
+}
+.carousel-item{
+    color: #5accb5 !important;
+}

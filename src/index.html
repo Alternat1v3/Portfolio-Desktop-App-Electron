@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Hello World!</title>
+    <link rel="stylesheet" href="../node_modules/bootstrap/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <script src="../node_modules/jquery/dist/jquery.slim.min.js"></script>
+    <script src="../node_modules/@popperjs/core/dist/umd/popper.min.js"></script>
+    <script src="../node_modules/bootstrap/dist/js/bootstrap.min.js"></script>
+    <script src="menu.js"></script>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+   <div class="container-fluid title my-1">
+    <i class="fa fa-close" id="close" onclick="close_app()" style="font-size:28px"></i>
+   </div>
+ <header>
+  <nav class="navbar navbar-dark bg-transparent fixed-top my-4">
+    <div class="container-fluid">
+      <img src="../assets/logo.png" class="navbar-brand me-auto my-3" href="#"></img>
+      <ul class="nav justify-content-end">
+        <li class="nav-item">
+          <a class="nav-link" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">About</a>
+        </li>
+      </ul>
+      <button class="navbar-toggler float-left" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasDarkNavbar"
+        aria-controls="offcanvasDarkNavbar" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="offcanvas offcanvas-end text-bg-dark" tabindex="-1" id="offcanvasDarkNavbar"
+        aria-labelledby="offcanvasDarkNavbarLabel">
+        <div class="offcanvas-header">
+          <h5 class="offcanvas-title" id="offcanvasDarkNavbarLabel">PORTFOLIO</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+          <ul class="navbar-nav justify-content-end flex-grow-1 pe-3 text-center">
+            <li class="nav-item">
+              <a class="nav-link" aria-current="page" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">About</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                Dropdown
+              </a>
+              <ul class="dropdown-menu dropdown-menu-dark">
+                <li><a class="dropdown-item" href="#">Action</a></li>
+                <li><a class="dropdown-item" href="#">Another action</a></li>
+                <li>
+                  <hr class="dropdown-divider">
+                </li>
+                <li><a class="dropdown-item" href="#">Something else here</a></li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </nav>
+ </header>
+
+  <h3 class="text-center">Select Project</h3>
+
+  <!-- <div class="container col-md-10 align-left">
+  <div class="row col-12">
+    <div class="col-md-9">
+<div class="card" style="width: 18rem;">
+  <img class="card-img-top" src="../GuyWearing.jpg" alt="Card image cap">
+  <div class="card-body">
+    <h5 class="card-title">2d Animations & Motion Graphics</h5>
+    <p class="card-text">Experience 5 Years+
+    </p>
+    <a href="#" class="btn btn-primary">View Projects</a>
+  </div>
+ </div>
+</div>
+
+<div class="col-md-3">
+ <div class="card" style="width: 18rem;">
+  <img class="card-img-top" src="../GuyWearing.jpg" alt="Card image cap">
+  <div class="card-body">
+    <h5 class="card-title">Card title</h5>
+    <p class="card-text">Experience 5 Years+
+    </p>
+    <a href="#" class="btn btn-primary">View Projects</a>
+  </div>
+</div>
+    </div>
+  </div>
+ </div> -->
+ <div class="container my-5">
+<div class="row mx-auto">
+  <div class="col-sm-6 my-5 text-center">
+    <div class="card">
+      <div class="card-body">
+        <img src="../assets/Art1.jpg" alt="" width="240" height="225">
+        <h5 class="card-title my-2" style="font-size: 15px !important;">2D Animations & Motion Graphics</h5>
+        <p class="card-text" style="font-size: 12px !important; color: #6600ff;">5 Years+ Experience</p>
+        <a href="video.html" class="btn mt-2" style="font-weight: lighter !important;">View Projects</a>
+      </div>
+    </div>
+  </div>
+  <div class="col-sm-6 my-5 text-center">
+    <div class="card">
+      <div class="card-body">
+        <img src="../assets/Art2.jpg" alt="" width="240" height="225">
+        <h5 class="card-title my-2"  style="font-size: 15px !important;">Digital Arts</h5>
+        <p class="card-text" style="font-size: 12px !important; color: #6600ff;">5 Years+ Experience</p>
+        <a href="animation.html" class="btn mt-2" style="font-weight: lighter !important;">View Projects</a>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+<header class="mb-0 footer p-4">
+  <div class="container text-center ">
+    <h2 class="text-black">HEY! I AM ZAEEM</h2>
+  </div>
+</header>
+  </body>
+</html>

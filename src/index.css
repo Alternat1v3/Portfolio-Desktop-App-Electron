@@ -1,0 +1,110 @@
+@font-face {
+  font-family: Gotham;
+  src: url(../assets/Gotham-Black.otf);
+}
+@font-face {
+  font-family: Brandon;
+  src: url(../assets/brandon-grotesque-black-58a8a3e824392.otf);
+}
+html::-webkit-scrollbar{
+  width: 5px;
+  border-radius: 50px;
+}
+html::-webkit-scrollbar-thumb{
+  background-color: #5accb5;
+}
+.title{
+  width: 100%;
+  background-color: #0a0a0a;
+  height: 2rem;
+  -webkit-app-region: drag;
+}
+i {
+  position: fixed;
+  top: 10px;
+  right: 10px;
+  float: right;
+  color: white;
+  cursor: pointer;
+  padding-right: 0.7rem;
+  -webkit-app-region: no-drag;
+}
+body {
+  font-family: Gotham,
+    Arial, sans-serif;
+    background-color: #0a0a0a !important;
+    color: whitesmoke !important;
+}
+.navbar-toggler-icon {
+  background-image: url("data: image/svg+xml, %3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30' %3e%3cpath stroke='rgba%2890, 204, 181, 0.55%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22' /%3e%3c/svg%3e");
+}
+.offcanvas{
+  background: #0a0a0a !important;
+}
+a:focus {
+  outline: none !important;
+}
+.navbar-brand{
+  width: 15rem;
+  padding-left: 20px;
+}
+.navbar-toggler{
+box-shadow: none !important;
+}
+.nav-link{
+  color:#5accb5;
+  margin: 10px;
+  font-weight: 600;
+  font-family: Arial, Helvetica, sans-serif !important;
+  text-transform: uppercase !important;
+}
+.nav-link:hover{
+  color: whitesmoke;
+  transition: all ease-in-out 0.4s;
+}
+.nav-link:active {
+color: none;
+}
+button{
+  border: none !important;
+  outline: none !important;
+}
+h3{
+  margin-top: 4.5em;
+}
+.card{
+  background-color: #0a0a0a !important;
+}
+.btn{
+  color: whitesmoke !important;
+  border: 1px solid whitesmoke !important;
+  border-radius: 50px !important;
+  background:#0a0a0a !important;
+  text-transform: uppercase !important;
+  transition: all ease-in-out 0.2s;
+}
+.btn:hover{
+  background: rgb(53, 51, 51) !important;
+}
+.card-body{
+  background-color: #111111;
+  text-align: left !important;
+  margin: auto;
+  border-radius:20px;
+}
+h2{
+  font-weight: lighter;
+}
+h3{
+  font-size: 2rem;
+  font-family: Arial, Helvetica, sans-serif;
+  text-transform: uppercase;
+}
+.footer{
+  background-color: #5accb5 !important;
+  font-family: Brandon;
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  width: 100% !important;
+}
