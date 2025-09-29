@@ -92,7 +92,7 @@ Portfolio-Desktop-App-Electron/
 - [ ] Add support for uploading new portfolio items dynamically.  
 - [ ] Enhance animations and transitions.  
 - [ ] Dark/light mode toggle.  
-- [ ] Export portfolio to PDF.  
+- [ ] User can plug the USB and it will automatically opens up.
 
 ---
 
