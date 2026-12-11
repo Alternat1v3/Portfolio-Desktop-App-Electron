@@ -90,3 +90,14 @@ typings/
 
 # Electron-Forge
 out/
+
+# Source media the app no longer uses. Kept on disk, left out of the repo.
+/assets/gif.gif
+/assets/gif.mp4
+/src/gif.gif
+/src/gif.mp4
+/assets/*.otf
+/assets/Art*
+/assets/close.png
+/2020/*.webp
+/GuyWearing.jpg

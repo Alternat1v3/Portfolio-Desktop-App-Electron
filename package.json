@@ -1,25 +1,26 @@
 {
   "name": "my-app",
-  "productName": "my-app",
+  "productName": "Zaeem Studio",
   "version": "1.0.0",
-  "description": "My Electron application description",
+  "description": "A desktop portfolio for 2D animation, motion graphics and digital art.",
   "main": "src/index.js",
   "scripts": {
     "start": "electron-forge start",
+    "media": "electron scripts/build-media.js",
+    "screenshots": "node scripts/screenshots.js",
     "package": "electron-forge package",
-    "make": "electron-forge make",
-    "publish": "electron-forge publish",
-    "lint": "echo \"No linting configured\""
+    "make": "electron-forge make"
   },
-  "keywords": [],
+  "keywords": [
+    "electron",
+    "portfolio",
+    "animation",
+    "gallery"
+  ],
   "author": "zohai",
   "license": "MIT",
   "dependencies": {
-    "bootstrap": "^5.2.3",
-    "electron-squirrel-startup": "^1.0.0",
-    "jquery": "^3.6.4",
-    "nodemon": "^2.0.22",
-    "popper": "^1.0.1"
+    "electron-squirrel-startup": "^1.0.0"
   },
   "devDependencies": {
     "@electron-forge/cli": "^6.1.1",

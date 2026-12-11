@@ -1,0 +1,108 @@
+{
+  "name": "Zaeem",
+  "studio": "Zaeem Studio",
+  "role": "2D animator, motion designer and digital artist",
+  "intro": "Character animation, motion graphics and digital paintings, collected from four years of work, 2019 to 2022.",
+  "experience": "5+ years",
+  "disciplines": [
+    {
+      "title": "2D Animation",
+      "text": "Short animated pieces, from first sketch to final render."
+    },
+    {
+      "title": "Motion Graphics",
+      "text": "Shapes, type and illustration set in motion."
+    },
+    {
+      "title": "Digital Art",
+      "text": "Illustration and digital painting: characters, scenes and studies."
+    }
+  ],
+  "cta": "Let's work together",
+  "featured": [
+    "2019/Art11.png",
+    "2020/Art5.jpg",
+    "2022/Art18.jpg",
+    "2019/Art7.png",
+    "2021/Art6.jpg",
+    "2020/Art10.jpg",
+    "2019/Art9.png",
+    "2020/Art6.jpg",
+    "2021/Art12.jpg",
+    "2019/Art1.png",
+    "2021/Art11.jpg",
+    "2022/Art4.jpg"
+  ],
+  "hidden": [
+    "2020/Art8.jpg",
+    "2020/Art13.jpg",
+    "2022/Art8.jpg",
+    "2022/Art9.jpg"
+  ],
+  "titles": {},
+  "videos": [
+    {
+      "file": "src/2019/Vid1.mp4",
+      "poster": "src/2019/Img1.png",
+      "year": 2019
+    },
+    {
+      "file": "src/2019/Vid2.mp4",
+      "poster": "src/2019/img2.png",
+      "year": 2019
+    },
+    {
+      "file": "src/2019/Vid3.mp4",
+      "poster": "src/2019/img3.png",
+      "year": 2019
+    },
+    {
+      "file": "src/2019/Vid4.mp4",
+      "poster": "src/2019/img4.png",
+      "year": 2019
+    },
+    {
+      "file": "src/2019/Vid5.mp4",
+      "poster": "src/2019/img5.png",
+      "year": 2019
+    },
+    {
+      "file": "src/2019/Vid6.mp4",
+      "poster": "src/2019/img6.png",
+      "year": 2019
+    },
+    {
+      "file": "src/2019/Vid7.mp4",
+      "poster": "src/2019/img7.png",
+      "year": 2019
+    },
+    {
+      "file": "src/2019/Vid8.mp4",
+      "poster": "src/2019/img8.png",
+      "year": 2019
+    },
+    {
+      "file": "src/2019/Vid9.mp4",
+      "poster": "src/2019/img9.png",
+      "year": 2019
+    },
+    {
+      "file": "src/2020/1 ANIMATION.mp4",
+      "poster": "src/2020/img1.png",
+      "year": 2020,
+      "title": "Animation"
+    },
+    {
+      "file": "src/2020/2 MOTION GRAPHIC.mp4",
+      "poster": "src/2020/img2.png",
+      "year": 2020,
+      "title": "Motion Graphic"
+    },
+    {
+      "file": "src/2020/3 Animation.mp4",
+      "poster": "src/2020/img3.png",
+      "year": 2020,
+      "title": "Animation"
+    }
+  ]
+}
